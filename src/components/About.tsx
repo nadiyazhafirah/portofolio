@@ -17,7 +17,7 @@ export default function About() {
           <span className="w-2 h-6 bg-blue-600 rounded-full inline-block" />
           Tentang Saya
         </h2>
-        <p className="text-slate-600 leading-relaxed text-sm md:text-base">
+        <p className="text-black leading-relaxed text-sm md:text-base">
           Saya tertarik untuk mengembangkan karir di bidang teknologi informasi, dengan fokus pada pengembangan perangkat lunak, analisis data, atau manajemen sistem informasi. Berbekal latar belakang pendidikan Sarjana Sistem Informasi, saya terbiasa melakukan analisis kebutuhan sistem, pengelolaan basis data, serta analisis data untuk mendukung operasional dan pengambilan keputusan.
         </p>
       </div>
